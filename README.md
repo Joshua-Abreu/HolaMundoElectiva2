@@ -3,7 +3,7 @@
 App web "Hola Mundo" en C# (.NET 10), empaquetada con Docker y desplegada automáticamente con GitHub Actions.
 
 - Imagen en Docker Hub: https://hub.docker.com/r/joshuaman230/holamundodevops
-- App en producción (Render): _pegar aquí la URL de Render_
+- App en producción (Render): https://holamundodevops-latest.onrender.com
 
 ## Pipeline (GitHub Actions)
 
